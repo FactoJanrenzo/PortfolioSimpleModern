@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Graphic Design Portfolio | Janrenzo</title>
+  <meta
+    name="description"
+    content="Graphic design portfolio by Janrenzo Facto featuring event flyers, social media content, thumbnails, posters, and campaign visuals."
+  >
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  >
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="portfolio-page">
+  <div class="scroll-progress" aria-hidden="true"></div>
+  <div class="cursor-ring" aria-hidden="true"></div>
+  <button class="theme-toggle" type="button" aria-label="Toggle dark mode">D</button>
+  <button class="back-to-top" type="button" aria-label="Back to top">&uarr;</button>
+
+  <div class="page-shell">
+    <header class="site-header">
+      <a class="brand" href="index.html" aria-label="Back to Janrenzo Facto portfolio">
+        <span class="brand-mark">JF</span>
+        <span>Janrenzo Facto</span>
+      </a>
+
+      <nav class="site-nav booking-nav" aria-label="Portfolio navigation">
+        <a href="index.html">Home</a>
+        <a href="index.html#services">Services</a>
+        <a href="booking.html">Booking</a>
+        <a href="index.html#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="portfolio-hero section">
+        <p class="eyebrow">Portfolio / Graphic design</p>
+        <h1>Graphic Design Portfolio</h1>
+        <p class="hero-text">
+          A curated set of optimized web-ready samples from event flyers, YouTube-style thumbnails,
+          social media posts, church campaigns, BPO hiring creatives, and business promos.
+        </p>
+      </section>
+
+      <section class="portfolio-filter-section" aria-label="Graphic design samples">
+        <div class="filter-row" aria-label="Portfolio filters">
+          <button class="filter-button is-active" type="button" data-filter="all">All</button>
+          <button class="filter-button" type="button" data-filter="event">Event</button>
+          <button class="filter-button" type="button" data-filter="social">Social</button>
+          <button class="filter-button" type="button" data-filter="thumbnail">Thumbnail</button>
+          <button class="filter-button" type="button" data-filter="web">Web</button>
+          <button class="filter-button" type="button" data-filter="campaign">Campaign</button>
+        </div>
+
+        <div class="portfolio-gallery">
+          <article class="portfolio-piece featured" data-category="event" data-lightbox-src="assets/portfolio/power-night.jpg" data-lightbox-title="Power Night">
+            <img src="assets/portfolio/power-night.jpg" alt="Power Night event flyer design">
+            <div><span>Event flyer</span><h2>Power Night</h2></div>
+          </article>
+          <article class="portfolio-piece" data-category="thumbnail" data-lightbox-src="assets/portfolio/mind-steve-jobs.jpg" data-lightbox-title="Mind of Steve Jobs">
+            <img src="assets/portfolio/mind-steve-jobs.jpg" alt="Mind of Steve Jobs thumbnail design">
+            <div><span>Thumbnail</span><h2>Mind of Steve Jobs</h2></div>
+          </article>
+          <article class="portfolio-piece" data-category="social" data-lightbox-src="assets/portfolio/mushroom-benefits.jpg" data-lightbox-title="Mushroom Benefits">
+            <img src="assets/portfolio/mushroom-benefits.jpg" alt="Mushroom benefits carousel design">
+            <div><span>Carousel</span><h2>Mushroom Benefits</h2></div>
+          </article>
+          <article class="portfolio-piece" data-category="event" data-lightbox-src="assets/portfolio/untold-story.jpg" data-lightbox-title="The Untold Story">
+            <img src="assets/portfolio/untold-story.jpg" alt="The Untold Story event creative">
+            <div><span>Poster</span><h2>The Untold Story</h2></div>
+          </article>
+          <article class="portfolio-piece" data-category="event" data-lightbox-src="assets/portfolio/lifeclass-party.jpg" data-lightbox-title="Lifeclass Party">
+            <img src="assets/portfolio/lifeclass-party.jpg" alt="Lifeclass party event design">
+            <div><span>Event design</span><h2>Lifeclass Party</h2></div>
+          </article>
+          <article class="portfolio-piece" data-category="social" data-lightbox-src="assets/portfolio/pastors-strategic.jpg" data-lightbox-title="Pastors Strategic Meeting">
+            <img src="assets/portfolio/pastors-strategic.jpg" alt="Pastors strategic meeting social design">
+            <div><span>Social content</span><h2>Pastors Strategic Meeting</h2></div>
+          </article>
+          <article class="portfolio-piece wide" data-category="web" data-lightbox-src="assets/portfolio/website-business.jpg" data-lightbox-title="Business Website Promo">
+            <img src="assets/portfolio/website-business.jpg" alt="Website for your business promotional design">
+            <div><span>Web promo</span><h2>Business Website Promo</h2></div>
+          </article>
+          <article class="portfolio-piece" data-category="social" data-lightbox-src="assets/portfolio/power-outage.jpg" data-lightbox-title="Solar Backup Explainer">
+            <img src="assets/portfolio/power-outage.jpg" alt="Power outage explainer infographic">
+            <div><span>Infographic</span><h2>Solar Backup Explainer</h2></div>
+          </article>
+          <article class="portfolio-piece" data-category="social" data-lightbox-src="assets/portfolio/vortex-quote.jpg" data-lightbox-title="Vortex Quote">
+            <img src="assets/portfolio/vortex-quote.jpg" alt="Vortex BPO motivational social post">
+            <div><span>Social post</span><h2>Vortex Quote</h2></div>
+          </article>
+          <article class="portfolio-piece" data-category="campaign" data-lightbox-src="assets/portfolio/vortex-hiring-va.jpg" data-lightbox-title="Virtual Assistant Hiring">
+            <img src="assets/portfolio/vortex-hiring-va.jpg" alt="Vortex BPO hiring virtual assistant design">
+            <div><span>Hiring ad</span><h2>Virtual Assistant Hiring</h2></div>
+          </article>
+          <article class="portfolio-piece" data-category="event" data-lightbox-src="assets/portfolio/sunday-family-cell.jpg" data-lightbox-title="Sunday Family Cell">
+            <img src="assets/portfolio/sunday-family-cell.jpg" alt="Sunday family cell celebration poster">
+            <div><span>Event poster</span><h2>Sunday Family Cell</h2></div>
+          </article>
+          <article class="portfolio-piece" data-category="event" data-lightbox-src="assets/portfolio/leaders-convergence.jpg" data-lightbox-title="Leaders Convergence">
+            <img src="assets/portfolio/leaders-convergence.jpg" alt="Leaders convergence event design">
+            <div><span>Event poster</span><h2>Leaders Convergence</h2></div>
+          </article>
+          <article class="portfolio-piece" data-category="social" data-lightbox-src="assets/portfolio/mothers-day.jpg" data-lightbox-title="Mother's Day">
+            <img src="assets/portfolio/mothers-day.jpg" alt="Mother's Day greeting design">
+            <div><span>Greeting</span><h2>Mother's Day</h2></div>
+          </article>
+          <article class="portfolio-piece wide" data-category="event" data-lightbox-src="assets/portfolio/empowerment-night.jpg" data-lightbox-title="Empowerment Night">
+            <img src="assets/portfolio/empowerment-night.jpg" alt="Empowerment night event design">
+            <div><span>Event poster</span><h2>Empowerment Night</h2></div>
+          </article>
+        </div>
+      </section>
+
+      <section class="portfolio-contact-strip">
+        <div>
+          <p class="eyebrow">Available for freelance and full-time work</p>
+          <h2>Let's make it happen. Get in touch now.</h2>
+        </div>
+        <div class="portfolio-contact-links">
+          <a href="mailto:janrenzofacto@gmail.com">janrenzofacto@gmail.com</a>
+          <a href="https://wa.me/639356720146" target="_blank" rel="noreferrer">WhatsApp</a>
+          <a href="booking.html">Booking page</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <a class="brand" href="index.html" aria-label="Janrenzo Facto home">
+        <span class="brand-mark">JF</span>
+        <span>Janrenzo Facto</span>
+      </a>
+      <p>Web development, graphic design, video editing, AI-assisted no-code builds, and digital marketing support.</p>
+      <div class="footer-links">
+        <a href="mailto:janrenzofacto@gmail.com">Email</a>
+        <a href="https://wa.me/639356720146" target="_blank" rel="noreferrer">WhatsApp</a>
+        <a href="booking.html">Booking</a>
+      </div>
+      <small>&copy; <span data-current-year>2026</span> Janrenzo Facto. All rights reserved.</small>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

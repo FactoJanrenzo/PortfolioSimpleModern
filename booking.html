@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Web Dev. & Digital Marketing Assistant | Janrenzo</title>
+  <meta
+    name="description"
+    content="Booking inquiry page for Janrenzo Facto web development, design, video editing, and digital marketing support."
+  >
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  >
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="booking-page">
+  <div class="scroll-progress" aria-hidden="true"></div>
+  <div class="cursor-ring" aria-hidden="true"></div>
+  <button class="theme-toggle" type="button" aria-label="Toggle dark mode">D</button>
+  <button class="back-to-top" type="button" aria-label="Back to top">&uarr;</button>
+  <div class="page-shell">
+    <header class="site-header">
+      <a class="brand" href="index.html" aria-label="Back to Janrenzo Facto portfolio">
+        <span class="brand-mark">JF</span>
+        <span>Janrenzo Facto</span>
+      </a>
+
+      <nav class="site-nav booking-nav" aria-label="Booking navigation">
+        <a href="index.html">Home</a>
+        <a href="portfolio.html">Portfolio</a>
+        <a href="index.html#services">Services</a>
+        <a href="index.html#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="booking-hero section">
+        <div class="booking-intro">
+          <p class="eyebrow">Booking form</p>
+          <h1>Start a project request.</h1>
+          <p class="hero-text">
+            Share the work you need, your timeline, and the best way to reach you. This page is designed
+            for web development, design, video editing, funnel, and marketing support inquiries.
+          </p>
+          <div class="booking-visual">
+            <img src="assets/portfolio/website-business.jpg" alt="Web design promotional sample">
+            <div class="booking-quick-links" aria-label="Helpful booking links">
+              <a href="portfolio.html">View portfolio</a>
+              <a href="https://drive.google.com/file/d/1qbtBvcVR5T3Vho7U3yDSo0Fkob22OT4I/view?usp=sharing" target="_blank" rel="noreferrer">View resume</a>
+              <a href="https://linktr.ee/janrenzofacto" target="_blank" rel="noreferrer">Linktree</a>
+            </div>
+          </div>
+        </div>
+
+        <form class="booking-form" action="mailto:janrenzofacto@gmail.com" method="post" enctype="text/plain">
+          <label>
+            Name
+            <input type="text" name="name" placeholder="Your name" required>
+          </label>
+          <label>
+            Email
+            <input type="email" name="email" placeholder="you@example.com" required>
+          </label>
+          <label>
+            Project type
+            <select name="project_type" required>
+              <option value="">Select one</option>
+              <option>Website or landing page</option>
+              <option>Graphic design</option>
+              <option>Video editing</option>
+              <option>Funnel or automation</option>
+              <option>Social media support</option>
+            </select>
+          </label>
+          <label>
+            Timeline
+            <select name="timeline" required>
+              <option value="">Select one</option>
+              <option>ASAP</option>
+              <option>1-2 weeks</option>
+              <option>This month</option>
+              <option>Flexible</option>
+            </select>
+          </label>
+          <label class="full-field">
+            Project details
+            <textarea name="details" rows="6" placeholder="Tell me what you want to build or improve." required></textarea>
+          </label>
+          <button class="button button-primary" type="submit">Send inquiry</button>
+          <a class="button button-secondary" href="https://wa.me/639356720146" target="_blank" rel="noreferrer">Message on WhatsApp</a>
+        </form>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <a class="brand" href="index.html" aria-label="Janrenzo Facto home">
+        <span class="brand-mark">JF</span>
+        <span>Janrenzo Facto</span>
+      </a>
+      <p>Web development, graphic design, video editing, AI-assisted no-code builds, and digital marketing support.</p>
+      <div class="footer-links">
+        <a href="mailto:janrenzofacto@gmail.com">Email</a>
+        <a href="https://wa.me/639356720146" target="_blank" rel="noreferrer">WhatsApp</a>
+        <a href="portfolio.html">Portfolio</a>
+      </div>
+      <small>&copy; <span data-current-year>2026</span> Janrenzo Facto. All rights reserved.</small>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
